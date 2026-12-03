@@ -1,7 +1,7 @@
 local ensure_installed_list = {
 	"lua_ls",
 
-	"zuban",
+	"ty",
 	"zls",
 	"ruff",
 
