@@ -10,7 +10,12 @@ return {
 		---@module 'blink.pairs'
 		---@type blink.pairs.Config
 		opts = {
-			mappings = { enabled = true, cmdline = true },
+			mappings = {
+				enabled = true,
+				cmdline = true,
+				-- the default <C-b> wrap mapping shadows the emacs-style <C-b> = <Left>
+				wrap = { ["<C-b>"] = false },
+			},
 			highlights = {
 				enabled = true,
 				groups = { "BlinkPairsOrange", "BlinkPairsPurple", "BlinkPairsBlue" },
